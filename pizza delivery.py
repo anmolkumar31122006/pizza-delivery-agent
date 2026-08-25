@@ -18,6 +18,6 @@ if pepperoni=="y":
         else:
             bill+=30
 if extra_cheese=="y":
-    bill+=30
+    bill+=50
     print(f"your final bill is :{bill}")
     
